@@ -1,1 +1,1 @@
-# medical-diagnosis
+# Medical-diagnosis-using-Machine-Learning
